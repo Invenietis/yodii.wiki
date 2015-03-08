@@ -1,5 +1,4 @@
-Welcome to the yodii wiki!
-===
+# Welcome to the yodii wiki!
 
-# Using Yodii
+## Using Yodii
 Main types that are used are:
